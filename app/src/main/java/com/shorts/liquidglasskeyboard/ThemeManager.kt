@@ -66,7 +66,7 @@ object ThemeManager {
             KeyboardTheme.LIQUID_GLASS -> if (dark)
                 ThemeColors(0xCC0D1117.toInt(), 0x33FFFFFF, 0x55FFFFFF, 0x66FFFFFF, 0xFFF5F5F7.toInt(), 0xFF6EC1FF.toInt())
             else
-                ThemeColors(0xCCEFF3F8.toInt(), 0x66FFFFFF, 0x80FFFFFF, 0x99FFFFFF, 0xFF1C1C1E.toInt(), 0xFF0A84FF.toInt())
+                ThemeColors(0xCCEFF3F8.toInt(), 0x66FFFFFF.toInt(), 0x80FFFFFF.toInt(), 0x99FFFFFF.toInt(), 0xFF1C1C1E.toInt(), 0xFF0A84FF.toInt())
             KeyboardTheme.TYPEWRITER -> if (dark)
                 ThemeColors(0xFF1A1714.toInt(), 0xFF2E2A26.toInt(), 0xFF4A443D.toInt(), 0xFF3C3733.toInt(), 0xFFEFE7DA.toInt(), 0xFFC0392B.toInt())
             else
